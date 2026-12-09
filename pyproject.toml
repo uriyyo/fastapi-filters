@@ -99,6 +99,8 @@ ignore = [
     "N818",    # ignore exception name should ends with Error suffix
     "FAST002", # allow to use non-annotated dependencies
     "PLR0913", # allow more than 5 arguments
+    "PLR0917", # allow more than 5 positional arguments
+    "CPY001",  # no copyright header required
     "PLR2004", # allow to compare with "magic numbers"
     "UP007",   # ignore X | Y annotation suggestion
     "TC001",   # ignore moving things to if TYPE_CHECKING block

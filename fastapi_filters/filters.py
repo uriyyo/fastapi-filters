@@ -124,7 +124,8 @@ def create_filters_from_model(
 
     def _get_type(f: FieldInfo) -> Any:
         if f.metadata:
-            return Annotated[(f.annotation, *f.metadata)]
+            args = (f.annotation, *f.metadata)
+            return Annotated[args]
 
         return f.annotation
 
